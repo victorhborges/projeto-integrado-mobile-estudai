@@ -43,3 +43,15 @@ erDiagram
 - O status da tarefa aceita `pendente` ou `concluida`.
 - `concluida_em` fica vazio enquanto a tarefa estiver pendente e recebe a data de conclusão ao mudar de status.
 - O progresso pode ser calculado por período usando tarefas concluídas e sessões de estudo registradas.
+
+## Wireframe textual do painel
+
+    ESTUDAÍ                         Semana atual
+    Olá, estudante!
+
+    Tarefas para hoje               3 pendentes
+    Progresso da semana             8 de 12 concluídas
+
+    [Adicionar tarefa]
+
+    Painel | Tarefas | Progresso
