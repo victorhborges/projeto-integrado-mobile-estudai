@@ -43,3 +43,10 @@ erDiagram
 - O status da tarefa aceita `pendente` ou `concluida`.
 - `concluida_em` fica vazio enquanto a tarefa estiver pendente e recebe a data de conclusão ao mudar de status.
 - O progresso pode ser calculado por período usando tarefas concluídas e sessões de estudo registradas.
+
+## Chaves e integridade dos dados
+
+- `id` é a chave primária de estudante, matéria, tarefa e sessão de estudo.
+- Cada tarefa deve guardar `estudante_id` e `materia_id` para identificar seu responsável e sua matéria.
+- Cada sessão deve guardar `estudante_id` e `materia_id` para identificar quem estudou e qual matéria foi estudada.
+- O sistema deve impedir que uma tarefa ou sessão faça referência a um estudante ou matéria inexistente.
